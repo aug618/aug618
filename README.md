@@ -13,54 +13,51 @@
 
 <br />
 
-[![Profile views](https://komarev.com/ghpvc/?username=aug618&label=PROFILE%20VIEWS&color=ff69b4&style=for-the-badge)](https://github.com/aug618)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-8be9fd?style=for-the-badge&logo=gmail&logoColor=161b22)](mailto:1107639166@qq.com)
-[![Blog](https://img.shields.io/badge/BLOG-aug618.github.io-00c7b7?style=for-the-badge&logo=hugo)](https://aug618.github.io/)
-
-<br />
-
-[English-version](./README_EN.md)
+<table width="100%">
+<tr>
+<td width="34%" align="center"><img src="https://komarev.com/ghpvc/?username=aug618&label=PROFILE%20VIEWS&color=D63384&style=for-the-badge" height="30" alt="profile views" /></td>
+<td width="33%" align="center"><a href="mailto:1107639166@qq.com"><img src="https://img.shields.io/badge/EMAIL-1107639166%40qq.com-5C7CFA?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="email" /></a></td>
+<td width="33%" align="center"><a href="https://aug618.github.io/"><img src="https://img.shields.io/badge/BLOG-aug618.github.io-20C997?style=for-the-badge&logo=hugo&logoColor=white" height="30" alt="personal blog" /></a></td>
+</tr>
+</table>
 
 </div>
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
+<td width="67%" valign="top">
 
 ## ◈ PROFILE
 
-<table>
-<tr>
-<td><img src="https://img.shields.io/badge/ALIAS-milkDragon%20%2F%20aug618-D63384?style=for-the-badge" alt="alias" /></td>
-<td><img src="https://img.shields.io/badge/BASE-Hokkaido-5C7CFA?style=for-the-badge" alt="base" /></td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/STATUS-Mysterious%20Guy-20C997?style=for-the-badge" alt="status" /></td>
-<td><img src="https://img.shields.io/badge/ROLE-Experimental%20Builder-FF922B?style=for-the-badge" alt="role" /></td>
-</tr>
-</table>
+### milkDragon / aug618
 
-<p>
-<img src="https://img.shields.io/badge/MAIN%20QUEST-AI%20%2F%20LLM%20%2F%20Vision-F8D7E6?style=flat-square&labelColor=FFF0F6&color=FFF0F6" alt="main quest" />
-<img src="https://img.shields.io/badge/SIDE%20QUEST-Make%20strange%20ideas%20runnable-E7F5FF?style=flat-square&labelColor=E7F5FF&color=E7F5FF" alt="side quest" />
-</p>
+**Mysterious Guy · Experimental Builder · Hokkaido**
 
-### Loading Now
+I work with large language models, agents, EEG-BCI, and human-computer interaction.
 
-![Large Language Models and Agents](https://img.shields.io/badge/01-Large%20Language%20Models%20%26%20Agents-FFF0F6?style=flat-square&labelColor=D63384)
-![Embodied Intelligence and RL](https://img.shields.io/badge/02-Embodied%20Intelligence%20%26%20RL-F3F0FF?style=flat-square&labelColor=7048E8)
-![Vision and BCI](https://img.shields.io/badge/03-Computer%20Vision%20%26%20BCI-E6FCF5?style=flat-square&labelColor=0CA678)
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="500">
+
+**Main quest**　Large Language Models / Visual Interaction / EEG-BCI / Federated Learning
+
+**Side quest**　Wake up - eat - sleep - repeat...
+
+**Current status**　
+<span>
+  <img src="https://cultofthepartyparrot.com/parrots/hd/githubparrot.gif" width="25" height="25" alt="GitHub parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/opensourceparrot.gif" width="25" height="25" alt="Open source parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/databaseparrot.gif" width="25" height="25" alt="Database parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="25" height="25" alt="Laptop parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/60fpsparrot.gif" width="25" height="25" alt="60 FPS parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/hypnoparrotlight.gif" width="25" height="25" alt="Hypno parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/databaseparrot.gif" width="25" height="25" alt="Database parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/fixparrot.gif" width="36" height="25" alt="Fix parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="25" height="25" alt="Laptop parrot" />
+</span>
 
 </td>
-<td width="42%" valign="top" align="center">
+<td width="33%" valign="middle" align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/216649421-9e9387cc-b2d3-4375-97e2-f4c43373d3ae.gif" width="300" alt="cute developer sticker" />
-
-### Current Mood
-
-<img src="https://img.shields.io/badge/FOCUS-AI%20LAB-ff79c6?style=flat-square" alt="focus" />
-<img src="https://img.shields.io/badge/COFFEE-∞-8be9fd?style=flat-square" alt="coffee" />
-<img src="https://img.shields.io/badge/BUGS-To%20be%20tamed-ffb86c?style=flat-square" alt="bugs" />
+<img src="https://user-images.githubusercontent.com/74038190/216649421-9e9387cc-b2d3-4375-97e2-f4c43373d3ae.gif" width="280" alt="developer at work" />
 
 </td>
 </tr>
@@ -89,6 +86,8 @@
 </tr>
 </table>
 
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/de30015f-dc5f-4ecf-a49b-ccd2b89776e4" width="500" alt="animated coding banner" />
+
 </div>
 
 ## ◈ PROJECT DOCK
@@ -100,7 +99,7 @@
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/aug618/VR-on-2D"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=aug618&repo=VR-on-2D&hide_border=false&bg_color=E7F5FF&title_color=1971C2&text_color=495057&icon_color=339AF0&border_color=A5D8FF&card_width=400" width="400" height="140" alt="VR-on-2D" /></a></td>
-<td width="50%" align="center"><a href="https://github.com/aug618/pytorch-model"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=aug618&repo=pytorch-model&hide_border=false&bg_color=E7F5FF&title_color=087F5B&text_color=495057&icon_color=20C997&border_color=DF9D1&card_width=400" width="400" height="140" alt="pytorch-model" /></a></td>
+<td width="50%" align="center"><a href="https://github.com/aug618/pytorch-model"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=aug618&repo=pytorch-model&hide_border=false&bg_color=E7F5FF&title_color=087F5B&text_color=495057&icon_color=20C997&border_color=96F2D7&card_width=400" width="400" height="140" alt="pytorch-model" /></a></td>
 </tr>
 </table>
 
@@ -108,18 +107,8 @@
 
 <table width="100%">
 <tr>
-<td width="50%" align="center" valign="top"><a href="https://github.com/aug618"><img src="https://github-readme-stats-fast.vercel.app/api?username=aug618&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&rank_icon=github&bg_color=FFF0F6&title_color=D63384&text_color=495057&icon_color=20C997&border_color=FFB3D9&custom_title=GitHub%20Telemetry" width="400" height="195" alt="GitHub telemetry" /></a></td>
-<td width="50%" align="center" valign="top"><a href="https://github.com/aug618"><img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aug618&layout=compact&langs_count=8&card_width=400&hide_border=false&bg_color=E7F5FF&title_color=1971C2&text_color=495057&icon_color=339AF0&border_color=A5D8FF&custom_title=Most%20Used%20Languages" width="400" height="195" alt="most used languages" /></a></td>
-</tr>
-<tr>
-<td width="50%" align="center"><img src="./assets/streak.en.svg" width="400" height="195" alt="GitHub streak" /></td>
-<td width="50%" align="center">
-<img src="https://img.shields.io/github/followers/aug618?label=Followers&style=for-the-badge&color=20C997&labelColor=E6FCF5" alt="followers" />
-<br /><br />
-<img src="https://img.shields.io/github/stars/aug618/VoxHire?label=VoxHire%20Stars&style=for-the-badge&color=FF922B&labelColor=FFF4E6" alt="VoxHire stars" />
-<br /><br />
-<img src="https://img.shields.io/github/last-commit/aug618/milkDragon-github-profile?label=Template%20Updated&style=for-the-badge&color=5C7CFA&labelColor=E7F5FF" alt="template updated" />
-</td>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/aug618"><img src="https://github-readme-stats-fast.vercel.app/api?username=aug618&show_icons=true&include_all_commits=true&count_private=true&card_width=437&hide_border=false&rank_icon=github&bg_color=FFF0F6&title_color=D63384&text_color=495057&icon_color=20C997&border_color=FFB3D9&custom_title=GitHub%20Telemetry" width="437" alt="GitHub telemetry" /></a></td>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/aug618"><img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aug618&layout=compact&langs_count=8&card_width=437&hide_border=false&bg_color=E7F5FF&title_color=1971C2&text_color=495057&icon_color=339AF0&border_color=A5D8FF&custom_title=Most%20Used%20Languages" width="437" alt="most used languages" /></a></td>
 </tr>
 <tr><td colspan="2" align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=aug618&bg_color=FFF7FB&color=495057&line=D63384&point=FF922B&area=true&hide_border=false&custom_title=milkDragon%20activity%20wave" width="100%" alt="activity graph" /></td></tr>
 </table>
