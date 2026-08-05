@@ -57,7 +57,7 @@ I work with large language models, agents, EEG-BCI, and human-computer interacti
 </td>
 <td width="33%" valign="middle" align="center">
 
-<img src="./milkDragon.gif" width="280" alt="developer at work" />
+<img src="./milkDragon.compact.gif" width="280" alt="developer at work" />
 
 </td>
 </tr>
