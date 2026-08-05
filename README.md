@@ -57,7 +57,7 @@ I work with large language models, agents, EEG-BCI, and human-computer interacti
 </td>
 <td width="33%" valign="middle" align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/216649421-9e9387cc-b2d3-4375-97e2-f4c43373d3ae.gif" width="280" alt="developer at work" />
+<img src="./milkDragon.gif" width="280" alt="developer at work" />
 
 </td>
 </tr>
@@ -86,7 +86,6 @@ I work with large language models, agents, EEG-BCI, and human-computer interacti
 </tr>
 </table>
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/de30015f-dc5f-4ecf-a49b-ccd2b89776e4" width="500" alt="animated coding banner" />
 
 </div>
 
